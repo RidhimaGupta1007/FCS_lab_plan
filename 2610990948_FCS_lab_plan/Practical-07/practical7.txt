@@ -1,0 +1,53 @@
+Program 7:
+Title of program: To understand the basic concepts of version
+control and perform fundamental Git operations such as repository
+creation, staging, committing, and viewing commit history.
+Objective:
+To introduce students to the principles of Distributed Version Control Systems (DVCS) using
+Git. This module provides hands-on experience in initializingrepositories, managing file
+lifecycles across the working directory,staging area, and local repository,and inspecting
+historical project snapshots.
+Learning Outcomes
+By the end of this lab, students will be able to:
+      Distinguish between local, staged, and committed file states within the Git workflow.
+       Install and configure Git on Linux, macOS, orWindows environments.
+       Initialize a new Git repository (gitinit) and verify repository tracking status (git status).
+      Stage and commit project changes using git add and git commit with meaningful
+     commit messages.
+      Inspect repository history using git log with various formatting flags oneline,(--    --stat, --
+       graph).
+Procedure:
+Installing Git
+Linux (Ubuntu / Debian)
+Linux (Fedora / RHEL)
+sudo dnfinstall git -y
+macOS
+Install via Homebrew or using macOS developer tools:
+brew install git
+Windows
+    1.  Download the official installer fromgit-scm.com.
+    2.  Run the executable and follow the setup wizard.
+    3.  Keep default options selected (ensuring Git Bash and system PATH integration are
+      checked).
+2. Initial One-Time Configuration
+Before creating commits, configure your user identity and default branch name globally
+across yoursystem:
+Hands-On Lab Procedure
+1.1. Repository Initialization:Workspace Setup.
+Create a project folderand transform it into a tracked Git repository.
+2.2. Creating and Inspecting Untracked Files:FileState Tracking.
+Create sample project files and inspect howGit detects untracked changes.
+3.3. Staging Changes for Commit:Staging Area.
+Move files from the working directory into the Git Staging Area (Index).
+# Verify staged files (Listed under'Changes to be committed')
+4.4. Committing Staged Changes:Creating Snapshots.
+Record a permanent snapshot of the staged files into the local repository history.
+5.5. Modifying Files and Reviewing Differences:Iterative Workflow.
+Update existing files, inspect exact modifications before staging, and create a second
+commit.
+6.6. Viewing Commit History:History Inspection.
+Inspect the linear chain of snapshots recorded in the repository.
+complete guide for:
+Command             Description
+                      Stages all modified and untracked files in the current working
+                  Shows exact line-by-line differences between working copy an

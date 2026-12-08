@@ -1,0 +1,53 @@
+Program 3:
+Title of program: Execute Directory-oriented commands: cd, pwd,
+mkdir, rmdirand their options
+Objective:
+To equip students with core competencies in navigating and managing the Linux filesystem
+hierarchy using directory-specific utilities,enabling efficient structure creation, absolute and
+relative traversal, symbolic link path handling, and safe directory cleanup.
+Learning Outcomes
+By the end of this lab, students will be able to:
+Identify the current working directory path usingpwd(in both logical and physical modes).
+Navigate the filesystem tree efficiently using standard shortcuts and path arguments with cd.
+Construct nested directory structures and set default directory permissions usingmkdir.
+Remove empty single and nested directory trees safely usingrmdir.
+Apply command-line options (-p, -m, -v, -L, -P) to control directory operations.
+Procedure:
+     i)  pwd(Print Working Directory)
+Prints the full absolute path of the current working directory to standard output.
+pwd[OPTION]
+      -L (Logical): Prints the environment$PWD value, including symbolic link paths
+      (default behavior).
+       -P (Physical): Resolves all symbolic links and displays the actual physical directory
+      path on the storage volume.
+Example:
+# Example: If'link_dir'points to '/var/www/html'
+cd link_dir
+pwd -L # Output: /home/user/link_dir
+pwd-P # Output: /var/www/html
+      i.  cd (Change Directory)
+Changes the shell working directory to the target directory specified.
+cd [OPTION] [DIRECTORY]
+     cd or cd ~: Changes to the current user's home directory ($HOME).
+     cd ..: Moves up one level to the parent directory.
+     cd -: Toggles back to the previous working directory recorded in $OLDPWD.
+     cd /: Switches directly to the root directory.
+       -P: Forces cd to navigate through physical directory paths rather than following
+      symbolic links.
+      i.  mkdir(Make Directories)
+Creates one ormore new directories at the specified paths.
+mkdir[OPTIONS] DIRECTORY...
+       -p (--parents): Creates parent directories as needed without throwing an errorif they
+      already exist. Essential for building deep paths in one command.
+     -m (--mode): Sets directory permission bits (likechmod) at creation time ratherthan
+      applying the system umask.
+       -v (--verbose): Displays a message forevery created directory.
+      i.  rmdir(Remove Empty Directories)
+Deletes empty directories. It acts as a safety tool because it refuses to delete folders
+containing files or other subdirectories.
+rmdir[OPTIONS] DIRECTORY...
+       -p (--parents): Removes the specified directory and its empty parent directories
+       recursively.
+       -v (--verbose): Outputs diagnostic information forevery directory processed.
+      --ignore-fail-on-non-empty: Suppresses failure messages  if a directory cannot be
+     removed because it contains files.

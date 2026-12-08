@@ -1,0 +1,64 @@
+Program 8:
+Title of program: To learn and execute basic Linux command-line
+operations for file management, directory navigation, file viewing,
+and obtaining command help through the terminal.
+Objective
+To introduce students to the Linux Command-Line Interface(CLI), establishing foundational
+skills for navigating the filesystem hierarchy,performing file and directory management,
+inspecting textual data, and utilizing built-in documentation to independently discover
+command parameters.
+Learning Outcomes
+By the end of this lab, students will be able to:
+      Navigate the Linux directory tree using absolute and relative pathnames pwd,with cd,
+     and ls.
+     Perform standard file and directory management tasks, including creation (touch,
+       mkdir), copying (cp), moving/renaming (mv), and removal (rm,rmdir).
+      Inspect andanalyze text file contents using whole-fileoutput (cat), paginated viewing
+        (less), and head/tail viewing (head, tail).
+      Retrieve command documentation and syntax assistance directly from the terminal
+      using man,whatis, info, and --help flags.
+Procedure:
+1.1. Environment Navigation Inspection:Directory Traversal.&
+Verify your current location in the filesystem hierarchy and explore directory contents using
+various flags.
+2.2. Directory & File Creation:Creation&Structure.
+Construct a structured directory hierarchy and create sample text files.
+3.3. File Copying, Moving, and Renaming:File Manipulation.
+Manipulate files across directories and perform renaming operations.
+4.4. Viewing File Contents:File Content Inspection.
+Inspect text file contents using different utilities tailored forshort and long files.
+5.5. Obtaining Command Assistance &Documentation:Help Systems.
+Learn howto independently research command parameters and system utility usage.
+man mkdir
+6.6. Directory & File Removal:Safe Cleanup.
+Safely delete test files and empty directories using interactive confirmation flags.
+Command Quick-Reference Summary
+Category       Command     Primary Function         Frequently Used Options
+Navigation      pwd             Print working directory   (None standard)
+                                                                                            -l (long format), -a (show
+                          ls                List directory contents     hidden), -h (human-
+                                                           readable sizes)
+                                                   ~ (home), .. (parent
+                cd           Change directory          folder), - (previous
+                                                                   directory)
+                                                              -p (create parent paths
+Management      mkdir        Make directory                                                         as needed), -v (verbose)
+                                Create empty file /      (None standard for
+                 touch                                update timestamp       simple creation)
+                                                                         -r (recursive for folders),
+                cp           Copy files/directories                                                                                      -i (interactive mode)
+                         Move or rename files/     -i (interactive mode), -v
+            mv                                       directories                (verbose)
+                          Remove files or            -r (recursive), -f (force),i -
+              rm                                       directories                  (interactive prompt)
+Viewing            cat            Display entire file          -n (numberall lines)
+                                                     -N (show line numbers);
+                                   Interactive paginated                     less                                   press / to search, q to
+                                 viewer                                                                   quit
+                                                            -n <count> (number of
+                             Comprehensive manual  Section numbers (e.g.,
+Help System     man                              page              man 1 ls, man 2 read)
+                                One-line summary
+                   whatis                            (None standard)                                lookup
+                                   Inline flag for quick    Added after almost any
+                      --help          options              command (e.g., rm --help)
